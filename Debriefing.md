@@ -30,7 +30,7 @@ Op 14 Oktober 2022 lever ik een nieuwe manier om tussen werkvormen te navigeren 
 ## Gebruikers
 De gebruikers van Visual Thinking zijn docenten en studenten van het HBO.
 
-## User stories
+## User story
 Als docent wil ik een prettig te navigeren overzicht met alle werkvormen zodat ik een werkvorm kan vinden die bij mijn les past.
 
 ## Relatie met andere projecten
