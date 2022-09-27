@@ -34,7 +34,7 @@ De gebruikers van Visual Thinking zijn docenten en studenten van het HBO.
 Als docent wil ik een prettig te navigeren overzicht met alle werkvormen zodat ik een werkvorm kan vinden die bij mijn les past.
 
 ## Relatie met andere projecten
-Tijdens de ontwikkeling van Visual Thinking is er veel gewerkt aan dit platform door Charley Muhren en CMD-studenten.
+Tijdens de ontwikkeling van Visual Thinking is er veel gewerkt aan dit platform door Charley Muhren en CMD-studenten. Tijdens deze drie weken wordt er ook door studenten aan andere user stories voor dit project gewerkt.
 
 
 
