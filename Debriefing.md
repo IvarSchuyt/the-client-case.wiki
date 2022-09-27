@@ -21,7 +21,7 @@ Er moet een manier om prettig te navigeren tussen werkvormen ontwikkeld worden. 
 Mijn doel is om een snelle en overzichtelijke manier te maken om onder alle werkvormen te zien welke het beste bij de gebruiker past. Hiermee blijft het thema van de website in stand en wordt tijd voor de gebruiker bespaart.
 
 ## Oplevering
-Op 14 Oktober 2022 lever ik een nieuwe manier om te navigeren aan. Alle gebruikte bestanden en code zullen toegankelijk zijn via github.
+Op 14 Oktober 2022 lever ik een nieuwe manier om tussen werkvormen te navigeren aan. Alle gebruikte bestanden en code zullen toegankelijk zijn via github.
 
 ## Randvoorwaarden
 • Huisstijl van Visual Thinking <br>
