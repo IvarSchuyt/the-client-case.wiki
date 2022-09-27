@@ -4,7 +4,7 @@ Project: Sprint 2 – Visual Thinking
 Opdrachtgever: Charley Muhren
 Versie 1.0
 
-# Contactgegevens
+## Contactgegevens
 Justus Sturkenboom: [j.p.sturkenboom@hva.nl](mailto:j.p.sturkenboom@hva.nl)
 Charley Muhren: [c.j.muhren@hva.nl](mailto:c.j.muhren@hva.nl)
 
