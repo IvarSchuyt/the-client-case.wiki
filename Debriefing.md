@@ -1,7 +1,7 @@
-Ivar Schuyt
-Datum: 26 September 2022
-Project: Sprint 2 – Visual Thinking
-Opdrachtgever: Charley Muhren
+Ivar Schuyt <br>
+Datum: 26 September 2022 <br>
+Project: Sprint 2 – Visual Thinking <br>
+Opdrachtgever: Charley Muhren <br>
 Versie 1.0
 
 ## Contactgegevens
