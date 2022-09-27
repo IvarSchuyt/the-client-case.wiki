@@ -5,7 +5,7 @@ Opdrachtgever: Charley Muhren
 Versie 1.0
 
 ## Contactgegevens
-Justus Sturkenboom: [j.p.sturkenboom@hva.nl](mailto:j.p.sturkenboom@hva.nl)
+Justus Sturkenboom: [j.p.sturkenboom@hva.nl](mailto:j.p.sturkenboom@hva.nl) <br>
 Charley Muhren: [c.j.muhren@hva.nl](mailto:c.j.muhren@hva.nl)
 
 ## Achtergrondinformatie
@@ -24,7 +24,7 @@ Mijn doel is om een snelle en overzichtelijke manier te maken om onder alle werk
 Op 14 Oktober 2022 lever ik een nieuwe manier om te navigeren aan. Alle gebruikte bestanden en code zullen toegankelijk zijn via github.
 
 ## Randvoorwaarden
-• Huisstijl van Visual Thinking
+• Huisstijl van Visual Thinking <br>
 • Responsive site
 
 ## Gebruikers
