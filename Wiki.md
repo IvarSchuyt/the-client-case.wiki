@@ -1,4 +1,4 @@
-## User story: Als docent wil ik een prettig te navigeren overzicht met alle werkvormen zodat ik een werkvorm kan vinden die bij mijn les past.
+### User story: Als docent wil ik een prettig te navigeren overzicht met alle werkvormen zodat ik een werkvorm kan vinden die bij mijn les past.
 
 # 8 schetsen
 ![IMG_9294](https://user-images.githubusercontent.com/112855849/192998602-6fea06f7-19e4-41de-bd81-c73fc207a843.jpg)
