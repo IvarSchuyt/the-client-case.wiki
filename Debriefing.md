@@ -36,7 +36,8 @@ Als docent wil ik een prettig te navigeren overzicht met alle werkvormen zodat i
 ## Relatie met andere projecten
 Bij de ontwikkeling van Visual Thinking is er veel gewerkt aan dit platform door Charley Muhren en CMD-studenten. Tijdens deze drie weken wordt er ook door studenten aan andere user stories voor dit project gewerkt.
 
-
+## Feedback debriefing
+"Bij relatie met andere projecten zou je nog kunnen beschrijven dat een aantal andere studenten tegelijk aan andere user stories werken."
 
 
 
