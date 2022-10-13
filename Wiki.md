@@ -19,7 +19,10 @@ Ik heb uiteindelijk een schets gemaakt voor de desktop- en mobiele site.
 # Figma Hi-Fi
 ### Desktop
 <br>
-![Visual Thinking HIFI](https://user-images.githubusercontent.com/112855849/192998741-89c63aa4-403c-48ae-b081-f01ec29634da.png)
+![Visual Thinking HIFI - Desktop](https://user-images.githubusercontent.com/112855849/195578824-a7a3bf2a-1ac0-4c11-ae52-6ea8cdfa8a25.png)
+
 ### Phone
 <br>
-![Visual Thinking HIFI - Phone](https://user-images.githubusercontent.com/112855849/193007489-0df232b2-2571-43df-bb68-e51783aa5204.png)
+![Visual Thinking HIFI - Phone](https://user-images.githubusercontent.com/112855849/195578797-162b7ce2-f29c-40ae-8888-5b8468cdefb2.png)
+
+
