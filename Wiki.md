@@ -19,11 +19,11 @@ Toen ik tevreden was met de indeling van mijn schets maakte ik een breakdownsche
 ![IMG_9300](https://user-images.githubusercontent.com/112855849/192998700-9dae9f5d-5bbe-4679-ba7b-de4c25b76f03.jpg)
 ![IMG_9299](https://user-images.githubusercontent.com/112855849/192998690-044e003f-cecd-48cf-8274-a2394533cadc.jpg)
 <br>
-(Desktop)
+(Desktop hifi)
 <br>
 ![Visual Thinking HIFI - Desktop](https://user-images.githubusercontent.com/112855849/195578824-a7a3bf2a-1ac0-4c11-ae52-6ea8cdfa8a25.png)
 <br>
-(Mobile)
+(Mobile hifi)
 <br>
 ![Visual Thinking HIFI - Phone](https://user-images.githubusercontent.com/112855849/195578797-162b7ce2-f29c-40ae-8888-5b8468cdefb2.png)
 <br>
