@@ -33,6 +33,12 @@ Voordat ik begon met coderen dacht ik na over wat het makkelijkste was om mee te
 
 # Testen
 Deze fase was erg belangrijk bij het maken van de site. Tijdens het valideren van mijn code bleek er een hoop fout te zijn. Gelukkig was het grootste deel door een foutje in prettier, wat met een paar keer klikken opgelost was. De rest van de fouten waren als issues ingeschoten door klasgenoten, deze waren vooral dingen die ik over het hoofd had gezien en gevolgen van slordig werken. Toen dit allemaal opgelost was besloot ik de site te testen op mijn IPhone. Ik realiseerde dat niet alles er hetzelfde uitzag en kwam er achter dat ik iets moest veranderen in mijn code zodat mijn site ook op safari werkte. Na lang zoeken op internet vond ik een gelukkig een oplossing.
+<br>
+<br>
+(Button werd op safari blauw in plaats van zwart)
+<br>
+![IMG_9346](https://user-images.githubusercontent.com/112855849/197748355-b5a0bec2-e4b6-4d62-a49a-95c23e4cae24.jpeg)
+
 
 # Integreren
 De site is online gezet met github pages.
