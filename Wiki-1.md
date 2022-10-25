@@ -8,6 +8,7 @@ In de ontwerpfase maakte ik eerst acht (lofi) schetsen, waarin ik vooral aandach
 ![schetsen 5-8](https://user-images.githubusercontent.com/112855849/195578476-ee1a2649-a68b-4042-ad7e-4b8a1692d863.png)
 <br>
 Toen ik tevreden was met de indeling van mijn schets maakte ik een breakdownschets en meteen daarna twee (hifi) schetsen in Figma, een voor desktop en een voor mobile. Dit was de eerste keer dat ik in Figma werkte, dus verder dan een 2d afbeelding van een site kwam ik niet. Tijdens het werken Figma merkte ik dat het een vrij overzichtelijke manier is om prototypes te bouwen dus ik ga hier in de toekomst zeker vaker mee werken.
+<br>
 (Verschillende filters waar ik bij de navigatie rekening mee moet houden.)
 <br>
 ![IMG_9295](https://user-images.githubusercontent.com/112855849/192998801-ab9158f9-029c-4503-867d-d243316eddc9.jpg)
@@ -17,11 +18,9 @@ Toen ik tevreden was met de indeling van mijn schets maakte ik een breakdownsche
 ### Desktop
 <br>
 ![Visual Thinking HIFI - Desktop](https://user-images.githubusercontent.com/112855849/195578824-a7a3bf2a-1ac0-4c11-ae52-6ea8cdfa8a25.png)
-
 ### Mobile
 <br>
 ![Visual Thinking HIFI - Phone](https://user-images.githubusercontent.com/112855849/195578797-162b7ce2-f29c-40ae-8888-5b8468cdefb2.png)
-
 
 # Bouwen
 Voordat ik begon met coderen dacht ik na over wat het makkelijkste was om mee te beginnen. Ik had namelijk nog niet eerder van een leeg html bestand een site gemaakt. Als eerste besloot ik om mobile first te beginnen, zoals aangeraden was tijdens de presentaties. Vervolgens begon ik vanaf bovenaan de pagina lijnen en blokken te plaatsen zodat ik een schematisch overzicht van de site kreeg. Toen ik hier klaar mee was voegde ik details toe zoals: de iconen in de header, plaatjes in het grid en hover-effecten. Ten slotte maakte ik een apart css-bestand aan voor de desktopversie en liet deze activeren door middel van een media-query.
