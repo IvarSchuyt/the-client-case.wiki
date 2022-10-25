@@ -9,6 +9,7 @@ In de ontwerpfase maakte ik eerst acht (lofi) schetsen, waarin ik vooral aandach
 <br>
 Toen ik tevreden was met de indeling van mijn schets maakte ik een breakdownschets en meteen daarna twee (hifi) schetsen in Figma, een voor desktop en een voor mobile. Dit was de eerste keer dat ik in Figma werkte, dus verder dan een 2d afbeelding van een site kwam ik niet. Tijdens het werken Figma merkte ik dat het een vrij overzichtelijke manier is om prototypes te bouwen dus ik ga hier in de toekomst zeker vaker mee werken.
 <br>
+<br>
 (Verschillende filters waar ik bij de navigatie rekening mee moet houden.)
 <br>
 ![IMG_9295](https://user-images.githubusercontent.com/112855849/192998801-ab9158f9-029c-4503-867d-d243316eddc9.jpg)
