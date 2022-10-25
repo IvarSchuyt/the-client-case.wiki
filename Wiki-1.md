@@ -1,5 +1,5 @@
 # Analyseren
-Dit project begon voor mij bij de briefing. Tijdens de briefing kreeg ik meer te weten over de opdrachtgever en user stories. Nadat ik mijn user story gekozen had maakte ik de debriefing. Na de debriefing was ik van plan om te beginnen met schetsen, maar voordat ik daar aan kon beginnen bestudeerde ik de styleguide en het prototype van de VTHBO-site.
+Dit project begon voor mij bij de briefing. Tijdens de briefing kreeg ik meer te weten over de opdrachtgever en user stories. Nadat ik mijn user story gekozen had maakte ik de [https://github.com/IvarSchuyt/the-client-case/wiki/Debriefing](Debriefing). Na de debriefing was ik van plan om te beginnen met schetsen, maar voordat ik daar aan kon beginnen bestudeerde ik de styleguide en het prototype van de VTHBO-site.
 
 # Ontwerpen
 In de ontwerpfase maakte ik eerst acht (lofi) schetsen, waarin ik vooral aandacht besteedde aan visuele hiërarchie en witruimte. Toen ik tevreden was met de indeling van mijn schets maakte ik een breakdownschets en meteen daarna twee (hifi) schetsen in Figma, een voor desktop en een voor mobile. Dit was de eerste keer dat ik in Figma werkte, dus verder dan een 2d afbeelding van een site kwam ik niet. Tijdens het werken Figma merkte ik dat het een vrij overzichtelijke manier is om prototypes te bouwen dus ik ga hier in de toekomst zeker vaker mee werken.
