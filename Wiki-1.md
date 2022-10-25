@@ -30,6 +30,11 @@ Toen ik tevreden was met de indeling van mijn schets maakte ik een breakdownsche
 
 # Bouwen
 Voordat ik begon met coderen dacht ik na over wat het makkelijkste was om mee te beginnen. Ik had namelijk nog niet eerder van een leeg html bestand een site gemaakt. Als eerste besloot ik om mobile first te beginnen, zoals aangeraden was tijdens de presentaties. Vervolgens begon ik vanaf bovenaan de pagina lijnen en blokken te plaatsen zodat ik een schematisch overzicht van de site kreeg. Toen ik hier klaar mee was voegde ik details toe zoals: de iconen in de header, plaatjes in het grid en hover-effecten. Ten slotte maakte ik een apart css-bestand aan voor de desktopversie en liet deze activeren door middel van een media-query.
+<br>
+<br>
+(De twee css-bestanden in mijn html)
+<br>
+![styles](https://user-images.githubusercontent.com/112855849/197749151-76deabb6-75d4-4c16-98f0-2ae8029a6e88.png)
 
 # Testen
 Deze fase was erg belangrijk bij het maken van de site. Tijdens het valideren van mijn code bleek er een hoop fout te zijn. Gelukkig was het grootste deel door een foutje in prettier, wat met een paar keer klikken opgelost was. De rest van de fouten waren als issues ingeschoten door klasgenoten, deze waren vooral dingen die ik over het hoofd had gezien en gevolgen van slordig werken. Toen dit allemaal opgelost was besloot ik de site te testen op mijn IPhone. Ik realiseerde dat niet alles er hetzelfde uitzag en kwam er achter dat ik iets moest veranderen in mijn code zodat mijn site ook op safari werkte. Na lang zoeken op internet vond ik een gelukkig een oplossing.
